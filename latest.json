@@ -1,0 +1,6 @@
+{
+  "version": "1.0.1",
+  "download": "https://dap-remap-updater.web.app/Kline_Remap.exe",
+  "notes": "Initial updater test",
+  "mandatory": false
+}
